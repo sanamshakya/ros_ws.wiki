@@ -8,3 +8,8 @@ This is the test for writing **wiki** in vim.
 
 This is the another test for writing ***markdown*** in vim.
 
+This is the third test for adding links [google](www.google.com)
+
+Adding url <www.google.con>
+
+
