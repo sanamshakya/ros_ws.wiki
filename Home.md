@@ -5,3 +5,6 @@ Welcome to the ros_ws wiki!
 [learning markdown ](https://www.swamphogg.com/2015/vim-setup/)
 This is the **formatted** text.
 This is the test for writing **wiki** in vim.
+
+This is the another test for writing ***markdown*** in vim.
+
