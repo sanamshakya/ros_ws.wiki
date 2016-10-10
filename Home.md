@@ -12,4 +12,8 @@ This is the third test for adding links [google](www.google.com)
 
 Adding url <www.google.con>
 
-
+Adding code `this is inline code`
+```
+This is the code blocks
+this is the test code block
+```
